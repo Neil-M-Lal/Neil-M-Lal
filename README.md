@@ -71,7 +71,7 @@
   <a href="https://github.com/Neil-M-Lal" target="_blank">
     <img src="https://img.shields.io/badge/GITHUB-1a1b26?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="#" target="_blank">
+  <a href="https://www.linkedin.com/in/neil-m-lal/" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </div>

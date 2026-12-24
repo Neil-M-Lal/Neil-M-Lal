@@ -22,7 +22,7 @@
 - 🚀 MCA Scholar at **Mar Athanasius College of Engineering (MACE)**, Kothamangalam.
 - 🎓 BCA Graduate from **National College, Ambalathara** (**84.77%**).
 - 🌱 Currently focusing on **Full-Stack Development**, **DSA**, and **Deep Learning / Time-Series Forecasting**.
-- 🛠️ Building projects like **Plant Disease Detection (AgroSmart)**, **GridSync**, **Clueboard**, **Pet Paradise**, and a **Sneaker Inventory Portal**.
+- 🛠️ Building projects like **Plant Disease Detection (AgroSmart)**, **Analyzing research papers on IoT Botnet & Anomaly Detection using lightweight deep learning**, **Clueboard**, **Pet Paradise**, and a **Sneaker Inventory Portal**.
 - 🎯 Open to **online virtual internships**, hackathons, and open-source collaborations.
 - ✨ Always chasing the next idea worth building.
 

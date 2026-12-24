@@ -1,82 +1,81 @@
-# Hi there, I'm Neil M Lal 👋
+<!-- Header Wave Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:6b21a8,100:ec4899&height=180&section=header&text=Neil%20M%20Lal&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descAlignY=58&descSize=18" width="100%" />
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](#)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/Neil-M-Lal)
+<div align="center">
+  <h2>Hey there, I'm Neil 👋</h2>
+  <h3>MCA Student & Developer</h3>
 
----
-
-### 🚀 About Me
-- 🎓 MCA Scholar at **Mar Athanasius College of Engineering (MACE)**, Kothamangalam.
-- 💻 BCA Graduate with a solid background in Computer Applications (84.77%).
-- 🔭 Focusing on **Full-Stack Development**, **Data Structures & Algorithms**, and **Deep Learning / Time-Series Forecasting**.
-- 🛠️ Currently developing and deploying web and intelligent systems.
-
----
-
-### 🛠️ Tech Stack & Tools
-
-**Languages & Core:**
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-
-**Web & Frameworks:**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
-
-**AI & Deep Learning:**
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-
-**Tools & Environment:**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+  <p>
+    <img src="https://img.shields.io/github/followers/Neil-M-Lal?label=FOLLOWERS&style=for-the-badge&color=ec4899&labelColor=1a1b26&logo=github&logoColor=white" alt="Followers" />
+    <img src="https://img.shields.io/github/stars/Neil-M-Lal?label=STARS&style=for-the-badge&color=a855f7&labelColor=1a1b26&logo=github&logoColor=white" alt="Stars" />
+    <img src="https://komarev.com/ghpvc/?username=Neil-M-Lal&label=PROFILE%20VIEWS&style=for-the-badge&color=f472b6&labelColor=1a1b26" alt="Profile Views" />
+  </p>
+</div>
 
 ---
 
-### 📂 Featured Projects
+### 👨‍💻 About Me
 
-* 🐾 **[Pet Paradise](https://github.com/Neil-M-Lal/Pet-Paradise)**<br>
-  A full-stack web application designed for pet adoption, supplies, and community management built with PHP, MySQL, and modern responsive front-end components.
-
-* ⚡ **[GridSync](https://github.com/Neil-M-Lal/GridSync)**<br>
-  A hybrid deep learning architecture (1D-CNN + GRU) for short-term solar generation and smart grid load forecasting.
-
-* 🍃 **[Plant Disease Detection](https://github.com/Neil-M-Lal/Plant-Disease-Detection)**<br>
-  A deep learning-based computer vision system trained on 2,000+ leaf images using Convolutional Neural Networks (CNN) to detect and classify crop diseases with high accuracy.
+- 🚀 MCA Scholar at **Mar Athanasius College of Engineering (MACE)**, Kothamangalam.
+- 🎓 BCA Graduate from **National College, Ambalathara** (**84.77%**).
+- 🌱 Currently focusing on **Full-Stack Development**, **DSA**, and **Deep Learning / Time-Series Forecasting**.
+- 🛠️ Building projects like **Plant Disease Detection (AgroSmart)**, **GridSync**, **Clueboard**, **Pet Paradise**, and a **Sneaker Inventory Portal**.
+- 🎯 Open to **online virtual internships**, hackathons, and open-source collaborations.
+- ✨ Always chasing the next idea worth building.
 
 ---
 
-### 📊 GitHub Activity
+### 💻 Tech Stack
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Neil-M-Lal&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Neil-M-Lal&theme=tokyonight" alt="Top Languages" height="165" />
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,php,mysql,html,css,js,bootstrap,react,nodejs,express,flask,tensorflow,opencv,git,github,vscode,vercel&perline=10" alt="Tech Stack" />
+</div>
 
 ---
 
-### 📫 Connect with Me
+### 📊 GitHub Analytics
 
-* **GitHub:** [@Neil-M-Lal](https://github.com/Neil-M-Lal)👋
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Neil-M-Lal&theme=transparent&hide_border=true&ring=ec4899&fire=ec4899&currStreakLabel=f472b6&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" alt="GitHub Streak" height="165" />
+</div>
 
-<!--
-**Neil-M-Lal/Neil-M-Lal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br />
 
-Here are some ideas to get you started:
+<div align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Neil-M-Lal&bg_color=0d1117&color=f472b6&line=ec4899&point=a855f7&area=true&hide_border=true&custom_title=Neil's%20Contribution%20Graph" alt="Contribution Graph" width="95%" />
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🐍 Contribution Graph
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Neil-M-Lal/Neil-M-Lal/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Neil-M-Lal/Neil-M-Lal/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Neil-M-Lal/Neil-M-Lal/output/github-contribution-grid-snake-dark.svg" width="95%" />
+  </picture>
+</div>
+
+---
+
+### 🌐 Let's Connect
+
+<div align="center">
+  <a href="https://neil-portfolio-brown.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/PORTFOLIO-ec4899?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/Neil-M-Lal" target="_blank">
+    <img src="https://img.shields.io/badge/GITHUB-1a1b26?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="#" target="_blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</div>
+
+<p align="center"><strong>See you in the next commit 🌸</strong></p>
+
+<!-- Footer Wave Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50:6b21a8,100:1a1b26&height=110&section=footer" width="100%" />

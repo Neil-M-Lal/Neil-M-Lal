@@ -1,7 +1,8 @@
 <!-- Header Wave Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:6b21a8,100:ec4899&height=180&section=header&text=Neil%20M%20Lal&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:6b21a8,100:ec4899&height=180&section=header&text=Neil%20M%20Lal&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20and%20ML%20Enthusiast&descAlignY=58&descSize=18" width="100%" />
 </div>
+
 
 <div align="center">
   <h2>Hey there, I'm Neil 👋</h2>
